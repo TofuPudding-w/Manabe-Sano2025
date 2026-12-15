@@ -1,0 +1,3 @@
+[submodule "third_party/TTNOpt"]
+	path = third_party/TTNOpt
+	url = https://github.com/Ryo-wtnb11/TTNOpt.git
